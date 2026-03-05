@@ -1,0 +1,147 @@
+:root {
+  --bg: #f4efe6;
+  --surface: #fffdf9;
+  --text: #1c1a18;
+  --muted: #5b544d;
+  --primary: #d2572a;
+  --primary-dark: #b44720;
+  --border: #e7ded2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: var(--text);
+  background: linear-gradient(160deg, #f7f1e8 0%, #f1e6d8 100%);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 1.5rem 0 5rem;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.hero-content {
+  margin-top: 4rem;
+  max-width: 700px;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  margin: 0 0 1rem;
+}
+
+.hero p,
+.section p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.hero-actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.2rem;
+  border-radius: 0.65rem;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid var(--primary);
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.btn-outline:hover {
+  background: #f6ece1;
+  border-color: #dbcdbb;
+}
+
+.btn-small {
+  padding: 0.55rem 1rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.grid {
+  margin-top: 1.6rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  padding: 1.25rem;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.section-alt {
+  background: #fff8ef;
+  border-top: 1px solid var(--border);
+}
+
+.cta {
+  text-align: center;
+  max-width: 700px;
+}
+
+.cta p {
+  margin: 0 auto 1.2rem;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-bottom: 3rem;
+  }
+
+  .hero-content {
+    margin-top: 2.5rem;
+  }
+}
